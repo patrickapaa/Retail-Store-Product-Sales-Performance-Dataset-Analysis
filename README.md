@@ -336,3 +336,7 @@ Correlation measures pairwise linear association. Regression coefficients are co
 ## Tools and techniques
 
 Exploratory data analysis · Pearson correlation · Multiple linear regression · Confidence intervals · Retail pricing and promotion analytics · Customer experience analysis
+
+outputs/charts/model-r2.svg
+
+outputs/charts/key-correlations.svg
