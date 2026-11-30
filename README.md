@@ -1,5 +1,9 @@
 # Retail-Store-Product-Sales-Dataset-Analysis
+
+
 <img width="792" height="397" alt="Retail Store Logo" src="https://github.com/user-attachments/assets/6c01fe00-159e-4c33-af94-72a3bc07bd15" />
+
+
  Exploratory data analysis of retail store product sales to uncover top performing drivers of store footfall
 # Retail Footfall, Pricing & Customer Experience Analysis
 
