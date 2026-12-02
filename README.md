@@ -1,12 +1,14 @@
 # Retail-Store-Product-Sales-Dataset-Analysis
 
 
+I am open to collaborate on a similar or related projects
+
 
 <img width="792" height="397" alt="Retail Store Logo" src="https://github.com/user-attachments/assets/6c01fe00-159e-4c33-af94-72a3bc07bd15" />
 
 
 
- Exploratory data analysis of retail store product sales to uncover top performing drivers of store footfall
+# Exploratory data analysis of retail store product sales to uncover top performing drivers of store footfall
 # Retail Footfall, Pricing & Customer Experience Analysis
 
 An exploratory retail analytics portfolio project examining how pricing, promotions, advertising, competitor price gaps, stock, weather and customer sentiment are associated with store footfall. The analysis uses 15,000 observations and combines correlation matrices with six multiple linear regression models.
@@ -120,11 +122,7 @@ Correlation measures pairwise linear association. Regression coefficients are co
 
 Exploratory data analysis · Pearson correlation · Multiple linear regression · Confidence intervals · Retail pricing and promotion analytics · Customer experience analysis
 
-
 ## Author
 
 **Patrick Apaa**  
 Retail analytics | Data analysis | Business decision support
-
-
-
