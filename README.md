@@ -13,7 +13,7 @@ An exploratory retail analytics portfolio project examining how pricing, promoti
 
 > **Headline:** Advertising spend has the strongest reported linear association with footfall (r = 0.789; one-predictor R² = 62.3%). Promotion intensity adds a positive adjusted association in its model. Price and discount effects depend on which variables are considered together. Weather, stock, competitor price gaps and customer sentiment have statistically detectable associations in some models, but little explanatory power for footfall overall.
 
-## Questions examined
+## Business Questions examined
 
 1. How are selling prices and discount percentages associated with footfall?
 2. How do promotion intensity and discount percentage relate to footfall?
