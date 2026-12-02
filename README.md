@@ -207,10 +207,10 @@ In the price-plus-discount model, higher price is associated with lower footfall
 
 Weather and stock have positive coefficients, but their joint model explains only 2.2% of footfall variation. They may be useful operational context, rather than strong standalone traffic forecasts. Sentiment and return rate together explain 4.8% of footfall variation. Separately, the pairwise correlation between sentiment and return rate is strongly negative (r = -0.673). This is consistent with better sentiment accompanying lower returns in the sample, but the data do not establish direction or causality.
 
-## Recommended next steps
+## Recommended next steps in the analysis
 
-- Recover the raw dataset with dates, store and product identifiers, units, and variable definitions.
-- Reconcile the BQ6 question with its model: the supplied footfall regression predicts footfall from sentiment and returns; it does not estimate return rate from sentiment. Fit a separate return-rate model if that is the business question.
+- To recover the raw dataset with dates, store and product identifiers, units, and variable definitions.
+- To further reconcile the BQ6 question with its model: the supplied footfall regression predicts footfall from sentiment and returns; it does not estimate return rate from sentiment. Fit a separate return-rate model if that is the business question.
 - Check predictor distributions, outliers, missingness, scaling and model assumptions; quantify multicollinearity, especially for promotion intensity and discounts.
 - Add time, store and product controls, and test nonlinear effects and interactions where commercially justified.
 - Evaluate predictive performance on a holdout set; use experiments or credible quasi-experimental designs to estimate causal campaign impact.
