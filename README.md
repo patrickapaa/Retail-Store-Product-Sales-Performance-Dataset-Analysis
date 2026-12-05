@@ -1,7 +1,6 @@
 # Retail-Store-Product-Sales-Dataset-Analysis
 
 
-I am open to collaborate on a similar or related projects
 
 
 <img width="792" height="397" alt="Retail Store Logo" src="https://github.com/user-attachments/assets/6c01fe00-159e-4c33-af94-72a3bc07bd15" />
